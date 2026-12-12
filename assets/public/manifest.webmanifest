@@ -1,0 +1,11 @@
+{
+  "name": "Kindora Mobile",
+  "short_name": "Kindora",
+  "description": "A warm AI companion for student wellbeing. Crisis phrases open real helplines; every reply passes a safety check.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#241531",
+  "theme_color": "#241531",
+  "icons": []
+}

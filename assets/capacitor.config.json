@@ -1,0 +1,22 @@
+{
+	"appId": "com.kindora.app",
+	"appName": "Kindora",
+	"webDir": "frontend",
+	"backgroundColor": "#241531",
+	"server": {
+		"androidScheme": "https",
+		"iosScheme": "capacitor",
+		"allowNavigation": [],
+		"cleartext": false
+	},
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	},
+	"ios": {
+		"contentInset": "automatic",
+		"limitsNavigationsToAppBoundDomains": true,
+		"scrollEnabled": true
+	}
+}

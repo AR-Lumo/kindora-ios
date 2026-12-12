@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; script-src 'self' 'unsafe-eval'; connect-src 'none'; form-action 'self'; base-uri 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#241531">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kindora">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Kindora</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20class%3D%22logo%22%20viewBox%3D%2270%2055%20370%20400%22%20aria-hidden%3D%22true%22%3E%3Cpath%20d%3D%22M256%2070C352%2070%20424%20138%20424%20232C424%20326%20352%20394%20256%20394C238%20394%20222%20392%20208%20388C186%20412%20150%20434%20104%20440C128%20420%20138%20400%20142%20372C110%20344%2088%20292%2088%20232C88%20138%20160%2070%20256%2070Z%22%20fill%3D%22%23FFB347%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%231B1230%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cline%20class%3D%22eye%22%20x1%3D%22204%22%20y1%3D%22178%22%20x2%3D%22204%22%20y2%3D%22238%22%20stroke-width%3D%2222%22%2F%3E%3Cline%20class%3D%22eye%20r%22%20x1%3D%22308%22%20y1%3D%22178%22%20x2%3D%22308%22%20y2%3D%22238%22%20stroke-width%3D%2222%22%2F%3E%3Cpath%20d%3D%22M262%20236C270%20258%20264%20272%20244%20276%22%20stroke-width%3D%2214%22%2F%3E%3Cpath%20d%3D%22M184%20298Q256%20366%20328%20298%22%20stroke-width%3D%2218%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles-extra.css">
+<link rel="stylesheet" href="styles-mobile.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="glow g1"></i><i class="glow g2"></i></div>
+<div class="drag" aria-hidden="true"></div>
+<main id="stage"></main>
+
+<div id="crisis" class="crisis" hidden role="alertdialog" aria-modal="true" aria-labelledby="crisis-title">
+  <div class="crisis-inner">
+    <div class="breathe" aria-hidden="true"><span id="breathe-word">Breathe in</span></div>
+    <h2 id="crisis-title">I'm really glad you told me.</h2>
+    <p class="crisis-lead">What you're feeling matters, and you deserve support from a real person right now.</p>
+    <p class="crisis-minor" id="crisis-minor" hidden>Please tell a parent, teacher or another adult you trust, right now. You don't have to explain it perfectly.</p>
+    <ul class="lines" id="crisis-lines"></ul>
+    <p class="crisis-emerg" id="crisis-emerg"></p>
+    <button class="btn ghost" id="crisis-back">I'm safe, take me back</button>
+  </div>
+</div>
+
+<script src="bridge_local.js"></script>
+<script src="safety.js"></script>
+<script src="persona.js"></script>
+<script src="theme.js"></script>
+<script src="features.js"></script>
+<script src="buddy.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
